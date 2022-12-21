@@ -52,3 +52,28 @@ L'intestazione di esempio sopra riportata contiene tutti gli elementi obbligator
   - valore obbligatorio
   - La data, e opzionalmente l'ora, dell'evento nel formato `ANNO-MESE-GIORNO` (`yyyy-MM-dd`). Se si desidera inserire l'ora di inizio è possibile aggiungerla come suffisso della data preceduta da una `T`. Ad esempio, `2022-12-21T20:30` rappresenta il "21 dicembre 2022 alle 20:30".
 
+## Creazione di un nuovo evento
+
+Per creare un nuovo evento:
+
+### 1. Spostarsi sulla tab `<> Code` in alto a sinistra:
+
+![image](https://user-images.githubusercontent.com/1325611/208992075-f58de524-37df-4762-b902-40bba19bdb07.png)
+
+### 2. Cliccare sulla cartella `_eventi`:
+
+![image](https://user-images.githubusercontent.com/1325611/208992351-e2240a52-9308-41ef-ac23-3c01fa0442c6.png)
+
+La schermata visualizza tutti gli eventi presenti:
+
+![image](https://user-images.githubusercontent.com/1325611/208992568-03158aa1-8cc2-4ff6-a584-b02cd71c357c.png)
+
+### 3. Cliccare su `Add File` e successivamente `+ Create new file`:
+
+![image](https://user-images.githubusercontent.com/1325611/208992978-ffeb9aa9-733c-4389-841b-9648ca8694bd.png)
+
+### 4. Assegnare un nome al nuovo file
+
+Il nuovo file vuoto viene creato e visualizzato
+
+![image](https://user-images.githubusercontent.com/1325611/208993507-10898115-9e1c-4179-91b1-7a8b6acfe2ce.png)
