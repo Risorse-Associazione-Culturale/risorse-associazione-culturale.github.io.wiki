@@ -1,5 +1,3 @@
-# Gestione eventi
-
 Ogni evento è rappresentato da un file markdown. Un file markdown è un file di solo testo con estensione `.md`, non richiede nessun editor (come Word or altri) per essere manipolato, ma il Blocco Note di Windows, TextEdit su macOS, or l'interfaccia web di GitHub sono sufficienti per creare o modificare un file markdown.
 
 ## Dove sono salvati gli eventi
