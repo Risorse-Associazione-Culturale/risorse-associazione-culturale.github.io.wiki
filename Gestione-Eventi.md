@@ -74,6 +74,26 @@ La schermata visualizza tutti gli eventi presenti:
 
 ### Assegnare un nome al nuovo file
 
-Il nuovo file vuoto viene creato e visualizzato
+Il nuovo file vuoto viene creato e visualizzato. Assegnare un nome, seguendo il formato [descritto in precedenza](#dove-sono-salvati-gli-eventi), ad esempio: `2023-02-12-reddito-di-cittadinanza-e-politiche-del-lavoro.md`:
 
 ![image](https://user-images.githubusercontent.com/1325611/208993507-10898115-9e1c-4179-91b1-7a8b6acfe2ce.png)
+
+### Inserire l'intestazione di base
+
+È possibile copiare il contenuto dell'intestazione di base di seguito. Posizionando il mouse sul seguente box, nella parte in alto a destra del box viene visualizzato un pulsante per copiare. Il contenuto copiato può essere incollato nel file del nuovo evento.
+
+```markdown
+---
+layout: event
+stato: "futuro"
+titolo: ""
+luogo: ""
+calendario: ""
+---
+```
+
+Una volta incollato, o compilato manualmente, il nuovo file risulterà come di seguito:
+
+![image](https://user-images.githubusercontent.com/1325611/208995914-e9077b93-802d-4c44-b3b1-490256be2c4c.png)
+
+Completare il contenuto del file aggiungendo, tra le virgolette, il `titolo`, il `luogo`, e la data (`calendario`) dell'evento. nessuno dei campi può contenere un "a capo", tutto il contenuto deve essere su una sola riga.
