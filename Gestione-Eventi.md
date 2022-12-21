@@ -1,0 +1,56 @@
+# Gestione eventi
+
+Ogni evento è rappresentato da un file markdown. Un file markdown è un file di solo testo con estensione `.md`, non richiede nessun editor (come Word or altri) per essere manipolato, ma il Blocco Note di Windows, TextEdit su macOS, or l'interfaccia web di GitHub sono sufficienti per creare o modificare un file markdown.
+
+## Dove sono salvati gli eventi
+
+Tutti gli eventi sono definiti nella cartella [`_eventi`](https://github.com/Risorse-Associazione-Culturale/risorse-associazione-culturale.github.io/tree/main/_eventi).
+
+Il nome del file dell'evento determina anche il suo indirizzo sul sito RISORSE.
+
+> Ad esempio, un evento il cui file si chiama `un-evento.md` sarà visualizzabile all'indirizzo `/eventi/un-evento`. Il nome del file senza l'estensione `.md`.
+
+Per questo motivo è importante che i nomi di file non contengano spazi che possono essere rimpiazzati con `-`, e non contengano caratteri speciali, o simboli come @, #, %, o altri, o caratteri accentati.
+
+Nella cartella `_eventi` i file sono ordinati alfabeticamente. Un modo semplice per tenerli ordinati è usare come prefisso del nome del file la data dell'evento in un formato ordinabile. Ad esempio:
+
+- `2021-10-05-un-evento.md`
+- `2021-11-23-un-altro-evento.md`
+
+La data è nel formato `ANNO-MESE-GIORNO`. I due file rappresentano due eventi diversi, saranno ordinati alfabeticamente dal più vecchio al più recente, e i loro indirizzi sul sito RISORSE saranno, rispettivamente:
+
+- `/eventi/2021-10-05-un-evento`
+- `/eventi/2021-10-05-un-altro-evento`
+
+## Formato di un evento
+
+Ogni evento ha lo stesso formato. I file iniziano sempre con un'intestazione. L'intestazione inizia con tre trattini `---` e si conclude con tre trattini `---`. Ad esempio, la seguente struttura rappresenta un evento:
+
+```markdown
+---
+layout: event
+stato: "futuro"
+titolo: "Evento di esempio"
+luogo: "l'indirizzo del luogo dell'evento"
+calendario: "2019-03-14"
+---
+```
+
+L'intestazione di esempio sopra riportata contiene tutti gli elementi obbligatori per definire un evento:
+
+- `layout`:
+  - valore obbligatorio
+  - Il valore è sempre "event" e definisce che il file in questione rappresenta un evento
+- `stato`
+  - valore obbligatorio
+  - Può assumere il valore di `futuro` o `completato `, definisce se un evento compare tra quelli futuri o tra quelli passati.
+- `titolo`
+  - valore obbligatorio
+  - Testo che rappresenta il titolo dell'evento
+- `luogo`
+  - valore obbligatorio
+  - Testo che rappresenta il luogo dell'evento
+- `calendario`
+  - valore obbligatorio
+  - La data, e opzionalmente l'ora, dell'evento nel formato `ANNO-MESE-GIORNO` (`yyyy-MM-dd`). Se si desidera inserire l'ora di inizio è possibile aggiungerla come suffisso della data preceduta da una `T`. Ad esempio, `2022-12-21T20:30` rappresenta il "21 dicembre 2022 alle 20:30".
+
