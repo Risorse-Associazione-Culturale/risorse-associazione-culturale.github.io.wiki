@@ -18,7 +18,7 @@ Nella cartella `_eventi` i file sono ordinati alfabeticamente. Un modo semplice 
 La data è nel formato `ANNO-MESE-GIORNO`. I due file rappresentano due eventi diversi, saranno ordinati alfabeticamente dal più vecchio al più recente, e i loro indirizzi sul sito RISORSE saranno, rispettivamente:
 
 - `/eventi/2021-10-05-un-evento`
-- `/eventi/2021-10-05-un-altro-evento`
+- `/eventi/2021-11-23-un-altro-evento`
 
 ## Formato di un evento
 
