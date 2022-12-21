@@ -96,4 +96,12 @@ Una volta incollato, o compilato manualmente, il nuovo file risulterà come di s
 
 ![image](https://user-images.githubusercontent.com/1325611/208995914-e9077b93-802d-4c44-b3b1-490256be2c4c.png)
 
-Completare il contenuto del file aggiungendo, tra le virgolette, il `titolo`, il `luogo`, e la data (`calendario`) dell'evento. nessuno dei campi può contenere un "a capo", tutto il contenuto deve essere su una sola riga.
+Completare il contenuto del file aggiungendo, tra le virgolette, il `titolo`, il `luogo`, e la data (`calendario`) dell'evento. nessuno dei campi può contenere un "a capo", tutto il contenuto deve essere su una sola riga. Il risultato sarà qualcosa di simile alla seguente immagine:
+
+![image](https://user-images.githubusercontent.com/1325611/208997761-cf19f159-1ab7-48c8-a8e5-806e84ac4995.png)
+
+### Aggiunta di testo libero per la pagina di dettaglio
+
+Le informazioni aggiunte fino ad ora servono per visualizzare gli eventi nelle varie liste presenti sul sito RISORSE. Lo spazio è limitato ed è importante essere succinti. È possible aggiungere ulteriori dettagli che compariranno nella pagina di dettaglio dell'evento. Come si vede dall'immagine qui sotto, tutto il testo che viene inserito dopo l'intestazione verrà visualizzato. È necessario che ci sia una riga vuota tra la fine dell'intestazione e il testo libero.
+
+![image](https://user-images.githubusercontent.com/1325611/208997636-93e59e58-0b53-48c8-a6b2-09d1fc049f8d.png)
