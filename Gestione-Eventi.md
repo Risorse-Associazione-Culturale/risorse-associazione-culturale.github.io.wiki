@@ -56,11 +56,11 @@ L'intestazione di esempio sopra riportata contiene tutti gli elementi obbligator
 
 Per creare un nuovo evento:
 
-### 1. Spostarsi sulla tab `<> Code` in alto a sinistra:
+### Spostarsi sulla tab `<> Code` in alto a sinistra
 
 ![image](https://user-images.githubusercontent.com/1325611/208992075-f58de524-37df-4762-b902-40bba19bdb07.png)
 
-### 2. Cliccare sulla cartella `_eventi`:
+### Cliccare sulla cartella `_eventi`
 
 ![image](https://user-images.githubusercontent.com/1325611/208992351-e2240a52-9308-41ef-ac23-3c01fa0442c6.png)
 
@@ -68,11 +68,11 @@ La schermata visualizza tutti gli eventi presenti:
 
 ![image](https://user-images.githubusercontent.com/1325611/208992568-03158aa1-8cc2-4ff6-a584-b02cd71c357c.png)
 
-### 3. Cliccare su `Add File` e successivamente `+ Create new file`:
+### Cliccare su `Add File` e successivamente `+ Create new file`
 
 ![image](https://user-images.githubusercontent.com/1325611/208992978-ffeb9aa9-733c-4389-841b-9648ca8694bd.png)
 
-### 4. Assegnare un nome al nuovo file
+### Assegnare un nome al nuovo file
 
 Il nuovo file vuoto viene creato e visualizzato
 
