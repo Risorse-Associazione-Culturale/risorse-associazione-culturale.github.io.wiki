@@ -8,7 +8,7 @@ Il nome del file dell'evento determina anche il suo indirizzo sul sito RISORSE.
 
 > Ad esempio, un evento il cui file si chiama `un-evento.md` sarà visualizzabile all'indirizzo `/eventi/un-evento`. Il nome del file senza l'estensione `.md`.
 
-Per questo motivo è importante che i nomi di file non contengano spazi che possono essere rimpiazzati con `-`, e non contengano caratteri speciali, o simboli come @, #, %, o altri, o caratteri accentati.
+Per questo motivo è importante che i nomi di file non contengano spazi (possono essere rimpiazzati con `-`) e non contengano caratteri speciali, o simboli come @, #, %, o altri, o caratteri accentati.
 
 Nella cartella `_eventi` i file sono ordinati alfabeticamente. Un modo semplice per tenerli ordinati è usare come prefisso del nome del file la data dell'evento in un formato ordinabile. Ad esempio:
 
