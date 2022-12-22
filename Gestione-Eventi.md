@@ -56,11 +56,11 @@ L'intestazione di esempio sopra riportata contiene tutti gli elementi obbligator
 
 Per creare un nuovo evento:
 
-### Spostarsi sulla tab `<> Code` in alto a sinistra
+**1. Spostarsi sulla tab `<> Code` in alto a sinistra**
 
 ![image](https://user-images.githubusercontent.com/1325611/208992075-f58de524-37df-4762-b902-40bba19bdb07.png)
 
-### Cliccare sulla cartella `_eventi`
+**2. Cliccare sulla cartella `_eventi`**
 
 ![image](https://user-images.githubusercontent.com/1325611/208992351-e2240a52-9308-41ef-ac23-3c01fa0442c6.png)
 
@@ -68,17 +68,17 @@ La schermata visualizza tutti gli eventi presenti:
 
 ![image](https://user-images.githubusercontent.com/1325611/208992568-03158aa1-8cc2-4ff6-a584-b02cd71c357c.png)
 
-### Cliccare su `Add File` e successivamente `+ Create new file`
+**3. Cliccare su `Add File` e successivamente `+ Create new file`**
 
 ![image](https://user-images.githubusercontent.com/1325611/208992978-ffeb9aa9-733c-4389-841b-9648ca8694bd.png)
 
-### Assegnare un nome al nuovo file
+**4. Assegnare un nome al nuovo file**
 
 Il nuovo file vuoto viene creato e visualizzato. Assegnare un nome, seguendo il formato [descritto in precedenza](#dove-sono-salvati-gli-eventi), ad esempio: `2023-02-12-reddito-di-cittadinanza-e-politiche-del-lavoro.md`:
 
 ![image](https://user-images.githubusercontent.com/1325611/208993507-10898115-9e1c-4179-91b1-7a8b6acfe2ce.png)
 
-### Inserire l'intestazione di base
+**5. Inserire l'intestazione di base**
 
 È possibile copiare il contenuto dell'intestazione di base di seguito. Posizionando il mouse sul seguente box, nella parte in alto a destra del box viene visualizzato un pulsante per copiare. Il contenuto copiato può essere incollato nel file del nuovo evento.
 
@@ -100,7 +100,7 @@ Completare il contenuto del file aggiungendo, tra le virgolette, il `titolo`, il
 
 ![image](https://user-images.githubusercontent.com/1325611/208997761-cf19f159-1ab7-48c8-a8e5-806e84ac4995.png)
 
-### Aggiunta di testo libero per la pagina di dettaglio
+**6. Aggiunta di testo libero per la pagina di dettaglio**
 
 Le informazioni aggiunte fino ad ora servono per visualizzare gli eventi nelle varie liste presenti sul sito RISORSE. Lo spazio è limitato ed è importante essere succinti. È possible aggiungere ulteriori dettagli che compariranno nella pagina di dettaglio dell'evento. Come si vede dall'immagine qui sotto, tutto il testo che viene inserito dopo l'intestazione verrà visualizzato. È necessario che ci sia una riga vuota tra la fine dell'intestazione e il testo libero.
 
