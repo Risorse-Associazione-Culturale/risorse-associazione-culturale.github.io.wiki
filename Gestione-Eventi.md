@@ -105,3 +105,19 @@ Completare il contenuto del file aggiungendo, tra le virgolette, il `titolo`, il
 Le informazioni aggiunte fino ad ora servono per visualizzare gli eventi nelle varie liste presenti sul sito RISORSE. Lo spazio è limitato ed è importante essere succinti. È possible aggiungere ulteriori dettagli che compariranno nella pagina di dettaglio dell'evento. Come si vede dall'immagine qui sotto, tutto il testo che viene inserito dopo l'intestazione verrà visualizzato. È necessario che ci sia una riga vuota tra la fine dell'intestazione e il testo libero.
 
 ![image](https://user-images.githubusercontent.com/1325611/208997636-93e59e58-0b53-48c8-a6b2-09d1fc049f8d.png)
+
+**7. Salvare il nuovo evento**
+
+Scorrere verso il fondo della pagina:
+
+1. Selezionare "Create a new branch for this commit and start a pull request.", l'altra opzione dovrebbe essere disabilitata.
+2. Lasciare il valore di default nel campo sottostante.
+3. Premere "Propose new file".
+
+![image](https://user-images.githubusercontent.com/1325611/209220428-52e361f2-0f7d-4b5a-aeaf-45f0ec1b482e.png)
+
+4. Nella schermata successiva lasciare tutto invariato e premere "Create pull request"
+
+![image](https://user-images.githubusercontent.com/1325611/209221037-98e6bdd6-93ca-47d1-b356-66c01eca133b.png)
+
+In questa fase iniziale, solo l'utente `@mauroservienti` è autorizzato a pubblicare modifiche. La "Pull request" appena creata è una richiesta di apportare modifiche alla versione pubblicata del sito RISORSE.
