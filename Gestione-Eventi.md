@@ -1,56 +1,4 @@
-Ogni evento è rappresentato da un file markdown. Un file markdown è un file di solo testo con estensione `.md`, non richiede nessun editor (come Word or altri) per essere manipolato, ma il Blocco Note di Windows, TextEdit su macOS, or l'interfaccia web di GitHub sono sufficienti per creare o modificare un file markdown.
-
-## Dove sono salvati gli eventi
-
-Tutti gli eventi sono definiti nella cartella [`_eventi`](https://github.com/Risorse-Associazione-Culturale/risorse-associazione-culturale.github.io/tree/main/_eventi).
-
-Il nome del file dell'evento determina anche il suo indirizzo sul sito RISORSE.
-
-> Ad esempio, un evento il cui file si chiama `un-evento.md` sarà visualizzabile all'indirizzo `/eventi/un-evento`. Il nome del file senza l'estensione `.md`.
-
-Per questo motivo è importante che i nomi di file non contengano spazi (possono essere rimpiazzati con `-`) e non contengano caratteri speciali, o simboli come @, #, %, o altri, o caratteri accentati.
-
-Nella cartella `_eventi` i file sono ordinati alfabeticamente. Un modo semplice per tenerli ordinati è usare come prefisso del nome del file la data dell'evento in un formato ordinabile. Ad esempio:
-
-- `2021-10-05-un-evento.md`
-- `2021-11-23-un-altro-evento.md`
-
-La data è nel formato `ANNO-MESE-GIORNO`. I due file rappresentano due eventi diversi, saranno ordinati alfabeticamente dal più vecchio al più recente, e i loro indirizzi sul sito RISORSE saranno, rispettivamente:
-
-- `/eventi/2021-10-05-un-evento`
-- `/eventi/2021-11-23-un-altro-evento`
-
-## Formato di un evento
-
-Ogni evento ha lo stesso formato. I file iniziano sempre con un'intestazione. L'intestazione inizia con tre trattini `---` e si conclude con tre trattini `---`. Ad esempio, la seguente struttura rappresenta un evento:
-
-```markdown
----
-layout: event
-stato: "futuro"
-titolo: "Evento di esempio"
-luogo: "l'indirizzo del luogo dell'evento"
-calendario: "2019-03-14"
----
-```
-
-L'intestazione di esempio sopra riportata contiene tutti gli elementi obbligatori per definire un evento:
-
-- `layout`:
-  - valore obbligatorio
-  - Il valore è sempre "event" e definisce che il file in questione rappresenta un evento
-- `stato`
-  - valore obbligatorio
-  - Può assumere il valore di `futuro` o `completato `, definisce se un evento compare tra quelli futuri o tra quelli passati.
-- `titolo`
-  - valore obbligatorio
-  - Testo che rappresenta il titolo dell'evento
-- `luogo`
-  - valore obbligatorio
-  - Testo che rappresenta il luogo dell'evento
-- `calendario`
-  - valore obbligatorio
-  - La data, e opzionalmente l'ora, dell'evento nel formato `ANNO-MESE-GIORNO` (`yyyy-MM-dd`). Se si desidera inserire l'ora di inizio è possibile aggiungerla come suffisso della data preceduta da una `T`. Ad esempio, `2022-12-21T20:30` rappresenta il "21 dicembre 2022 alle 20:30".
+Tutti gli eventi sono salvati nella cartella [`_eventi`](https://github.com/Risorse-Associazione-Culturale/risorse-associazione-culturale.github.io/tree/main/_eventi).
 
 ## Creazione di un nuovo evento
 
@@ -74,7 +22,12 @@ La schermata visualizza tutti gli eventi presenti:
 
 **4. Assegnare un nome al nuovo file**
 
-Il nuovo file vuoto viene creato e visualizzato. Assegnare un nome, seguendo il formato [descritto in precedenza](#dove-sono-salvati-gli-eventi), ad esempio: `2023-02-12-reddito-di-cittadinanza-e-politiche-del-lavoro.md`:
+Il nuovo file vuoto viene creato e visualizzato. Assegnare un nome al file seguendo alcune regole di base:
+
+- Il nome del file sia tutto minuscolo. Ad esempio, invece di `Reddito di Cittadinanza e Politiche del lavoro` è meglio usare `reddito di cittadinanza e politiche del lavoro`.
+- Il nome del file non contenga spazi, possono essere rimpiazzati con `-`. Ed esempio, invece di `reddito di cittadinanza e politiche del lavoro` è meglio usare `reddito-di-cittadinanza-e-politiche-del-lavoro`.
+- Il nome del file deve _sempre_ finire con `.md`. Ad esempio, `reddito-di-cittadinanza-e-politiche-del-lavoro.md`.
+- Il nome del file sia preceduto dalla data dell'evento nel formato "anno-mese-giorno". Ad esempio, `2023-02-12-reddito-di-cittadinanza-e-politiche-del-lavoro.md` se l'evento è il 12 febbraio 2023.
 
 ![image](https://user-images.githubusercontent.com/1325611/208993507-10898115-9e1c-4179-91b1-7a8b6acfe2ce.png)
 
@@ -96,7 +49,15 @@ Una volta incollato, o compilato manualmente, il nuovo file risulterà come di s
 
 ![image](https://user-images.githubusercontent.com/1325611/208995914-e9077b93-802d-4c44-b3b1-490256be2c4c.png)
 
-Completare il contenuto del file aggiungendo, tra le virgolette, il `titolo`, il `luogo`, e la data (`calendario`) dell'evento. nessuno dei campi può contenere un "a capo", tutto il contenuto deve essere su una sola riga. Il risultato sarà qualcosa di simile alla seguente immagine:
+Completare il contenuto del file aggiungendo, tra le virgolette, il `titolo`, il `luogo`, e la data (`calendario`) dell'evento. I seguenti campi devono tutti essere compilati:
+
+- `titolo`: Testo che rappresenta il titolo dell'evento
+- `luogo`: Testo che rappresenta il luogo dell'evento
+- `calendario`: La data dell'evento nel formato `ANNO-MESE-GIORNO` (`yyyy-MM-dd`). Se si desidera inserire l'ora di inizio è possibile aggiungerla come suffisso della data preceduta da una `T`. Ad esempio, `2022-12-21T20:30` rappresenta il "21 dicembre 2022 alle 20:30".
+
+> Nota: Nessuno dei campi può contenere un "a capo", tutto il contenuto deve essere su una sola riga.
+
+Il risultato sarà qualcosa di simile alla seguente immagine:
 
 ![image](https://user-images.githubusercontent.com/1325611/208997761-cf19f159-1ab7-48c8-a8e5-806e84ac4995.png)
 
