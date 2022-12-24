@@ -67,17 +67,17 @@ Le informazioni aggiunte fino ad ora servono per visualizzare gli eventi nelle v
 
 ![image](https://user-images.githubusercontent.com/1325611/208997636-93e59e58-0b53-48c8-a6b2-09d1fc049f8d.png)
 
-**7. Salvare il nuovo evento**
+## Salvare un evento
 
-Scorrere verso il fondo della pagina:
+Per salvare un nuovo evento o un evento appena modificato, scorrere verso il fondo della pagina e:
 
 1. Selezionare "Create a new branch for this commit and start a pull request.", l'altra opzione dovrebbe essere disabilitata.
 2. Lasciare il valore di default nel campo sottostante.
-3. Premere "Propose new file".
+3. Premere "Propose new file":
 
 ![image](https://user-images.githubusercontent.com/1325611/209220428-52e361f2-0f7d-4b5a-aeaf-45f0ec1b482e.png)
 
-4. Nella schermata successiva lasciare tutto invariato e premere "Create pull request"
+4. Nella schermata successiva lasciare tutto invariato e premere "Create pull request":
 
 ![image](https://user-images.githubusercontent.com/1325611/209221037-98e6bdd6-93ca-47d1-b356-66c01eca133b.png)
 
