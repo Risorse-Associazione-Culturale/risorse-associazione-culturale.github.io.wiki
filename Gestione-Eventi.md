@@ -68,6 +68,20 @@ Le informazioni aggiunte fino ad ora servono per visualizzare gli eventi nelle v
 
 ![image](https://user-images.githubusercontent.com/1325611/208997636-93e59e58-0b53-48c8-a6b2-09d1fc049f8d.png)
 
+## Modifica di un evento esistente
+
+Selezionare l'evento che si desidera modificare nella cartella [`_eventi`](https://github.com/Risorse-Associazione-Culturale/risorse-associazione-culturale.github.io/tree/main/_eventi).
+
+Una volta selezionato l'evento, utulizzare la "Matita" per inziare la fase di modifica:
+
+![image](https://github.com/Risorse-Associazione-Culturale/risorse-associazione-culturale.github.io/assets/1325611/0ffda375-247c-4eb9-b05e-9a5c9efc8504)
+
+La pagina dell'evento diventerà modificabile:
+
+![image](https://github.com/Risorse-Associazione-Culturale/risorse-associazione-culturale.github.io/assets/1325611/a6d30efe-185a-4d10-bec1-2ba02f7cf34b)
+
+Apportare le modifica necessarie e procedere al salvataggio seguendo le istruzioni per [salvare un evento](#salvare-un-evento).
+
 ## Aggiungere il link alla registrazione di un evento esistente
 
 Un evento completato potrebbe essere stato registrato, nel qual caso è possibile aggiungere un collegamento alla registrazione (tipicamente caricata su YouTube).
