@@ -41,7 +41,7 @@ layout: event
 stato: "futuro"
 titolo: ""
 luogo: ""
-calendario: ""
+data_evento: ""
 ---
 ```
 
@@ -53,7 +53,8 @@ Completare il contenuto del file aggiungendo, tra le virgolette, il `titolo`, il
 
 - `titolo`: Testo che rappresenta il titolo dell'evento
 - `luogo`: Testo che rappresenta il luogo dell'evento
-- `calendario`: La data dell'evento nel formato `ANNO-MESE-GIORNO` (`yyyy-MM-dd`). Se si desidera inserire l'ora di inizio è possibile aggiungerla come suffisso della data preceduta da una `T`. Ad esempio, `2022-12-21T20:30` rappresenta il "21 dicembre 2022 alle 20:30".
+- `data_evento`: La data dell'evento nel formato `ANNO-MESE-GIORNO` (`yyyy-MM-dd`).
+- `ora_evento`: L'ora di inizio. Ad esempio, `20:30`.
 
 > Nota: Nessuno dei campi può contenere un "a capo", tutto il contenuto deve essere su una sola riga.
 
@@ -66,6 +67,59 @@ Il risultato sarà qualcosa di simile alla seguente immagine:
 Le informazioni aggiunte fino ad ora servono per visualizzare gli eventi nelle varie liste presenti sul sito RISORSE. Lo spazio è limitato ed è importante essere succinti. È possible aggiungere ulteriori dettagli che compariranno nella pagina di dettaglio dell'evento. Come si vede dall'immagine qui sotto, tutto il testo che viene inserito dopo l'intestazione verrà visualizzato. È necessario che ci sia una riga vuota tra la fine dell'intestazione e il testo libero.
 
 ![image](https://user-images.githubusercontent.com/1325611/208997636-93e59e58-0b53-48c8-a6b2-09d1fc049f8d.png)
+
+## Aggiungere il link alla registrazione di un evento esistente
+
+Un evento completato potrebbe essere stato registrato, nel qual caso è possibile aggiungere un collegamento alla registrazione (tipicamente caricata su YouTube).
+
+L'aggiunta del collegamento alla registrazione è determinata dalla presenza del campo `registrazione`. Il campo `registrazione` può avere due valori:
+
+```markdown
+registrazione: ""
+```
+
+Se il campo `registrazione` è una stringa vuota ("") sul sito Risorse verrà visualizzato il messaggio "Registrazione in fase di elaborazione".
+
+```markdown
+registrazione: "collegamento a YouTube"
+```
+
+Se il campo `registrazione` è un collegamento a YouTube sul sito Risorse verrà visualizzato il collegamento sensibile e cliccabile per visualizzare la registrazione.
+
+La posizione del campo `registrazione` dipende se l'evento è un evento singolo o un evento composto da più sessioni e ci sono registrazioni diverse per ogni sessione.
+
+### Evento singolo
+
+Per un evento singolo o con una registrazione unica per utte le sessioni, il campo registrazione viene posizionato in coda agli altri già presenti, come nel seguente esempio: 
+
+```markdown
+---
+stato: "completato"
+titolo: ""
+luogo: ""
+registrazione: ""
+---
+```
+
+### Evento multi-sessione
+
+Per un evento multi-sessione in cui ogni sessione ha una registrazione diversa, si può aggiungere il campo `registrazione` ad ogni sessione:
+
+```markdown
+---
+stato: "completato"
+sessioni:
+- titolo: ""
+  relatori: ""
+  registrazione: ""
+- titolo: ""
+  relatori: ""
+  registrazione: ""
+data_evento: ""
+---
+```
+
+> Nota: Da notare che in questo secondo caso il cmapo `registrazione` è allineato con `relatori`.
 
 ## Salvare un evento
 
